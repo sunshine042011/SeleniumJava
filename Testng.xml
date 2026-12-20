@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="POMBasedFrameworkSuite">
+    <listeners>
+        <listener class-name="listener.TestListener"/>
+    </listeners>
+
+    <test name="RegressionTests">
+        <classes>
+            <class name="tests.HomePageTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.RegistrationTest"/>
+            <class name="tests.ProductPageTest"/>
+<!--            <class name="tests.CartPageTest"/>-->
+<!--            <class name="tests.PaymentPageTest"/>-->
+<!--            <class name="tests.OrderPlacedTest"/>-->
+        </classes>
+    </test>
+</suite>

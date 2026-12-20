@@ -1,0 +1,44 @@
+2026-12-18 22:00:06 [INFO ] Log - === Suite Started: RegressionTests ===
+2026-12-18 22:00:06 [INFO ] Log - Launching Chrome for entire Suite
+2026-12-18 22:00:09 [INFO ] Log - [STARTED] verifySignupLinkAndNavigate
+2026-12-18 22:00:10 [INFO ] Log - Initializing HomePage
+2026-12-18 22:00:10 [INFO ] Log - Verifying Signup / Login link is visible on Home Page
+2026-12-18 22:00:10 [INFO ] Log - Clicking Signup / Login link
+2026-12-18 22:00:11 [INFO ] Log - Successfully navigated to Signup / Login page
+2026-12-18 22:00:11 [INFO ] Log - [PASSED] verifySignupLinkAndNavigate
+2026-12-18 22:00:11 [INFO ] Log - Closing Chrome after entire Suite
+2026-12-18 22:00:11 [INFO ] Log - Launching Chrome for entire Suite
+2026-12-18 22:00:14 [INFO ] Log - [STARTED] loginTest
+2026-12-18 22:00:14 [INFO ] Log - Step 1: Navigating from Home Page to Login/Signup Page
+2026-12-18 22:00:15 [INFO ] Log - Step 2: Entering email and password in Login
+2026-12-18 22:00:19 [INFO ] Log - [PASSED] loginTest
+2026-12-18 22:00:19 [INFO ] Log - Closing Chrome after entire Suite
+2026-12-18 22:00:19 [INFO ] Log - Launching Chrome for entire Suite
+2026-12-18 22:00:22 [INFO ] Log - [STARTED] signupTest
+2026-12-18 22:00:22 [INFO ] Log - Step 1: Navigating from Home Page to Login/Signup Page
+2026-12-18 22:00:24 [INFO ] Log - Step 2: Entering new user name and email in New User Signup
+2026-12-18 22:00:26 [INFO ] Log - [PASSED] signupTest
+2026-12-18 22:00:26 [INFO ] Log - Closing Chrome after entire Suite
+2026-12-18 22:00:26 [INFO ] Log - Launching Chrome for entire Suite
+2026-12-18 22:00:29 [INFO ] Log - [STARTED] NewUserRegistration
+2026-12-18 22:00:29 [INFO ] Log - Step 1: Navigating from Home Page to Signup / Login Page
+2026-12-18 22:00:32 [INFO ] Log - Step 2: Entering initial Name and unique Email on Login/Signup Page
+2026-12-18 22:00:35 [INFO ] Log - Step 3: Filling out Account & Address Information on Registration Page
+2026-12-18 22:00:40 [INFO ] Log - Step 4: Verifying Account Created confirmation and clicking Continue
+2026-12-18 22:00:51 [INFO ] Log - [PASSED] NewUserRegistration
+2026-12-18 22:00:51 [INFO ] Log - Closing Chrome after entire Suite
+2026-12-18 22:00:51 [INFO ] Log - Launching Chrome for entire Suite
+2026-12-18 22:00:54 [INFO ] Log - [STARTED] verifySearchViewAndAddProductToCart
+2026-12-18 22:00:54 [INFO ] Log - Step 1: Navigating from Home Page to Signup / Login Page
+2026-12-18 22:00:55 [INFO ] Log - Step 2: Login for Page testing - used default values from base class 
+2026-12-18 22:00:58 [INFO ] Log - Step 3: Navigating from Home Page to Products Page After Login
+2026-12-18 22:01:00 [INFO ] Log - Step 4: Searching for 'tshirt' on Product Page
+2026-12-18 22:01:02 [INFO ] Log - Step 5: Viewing first searched product details
+2026-12-18 22:01:03 [INFO ] Log - Step 6: Adding product to cart and clicking Continue Shopping
+2026-12-18 22:01:05 [INFO ] Log - Step 7: Test Cart Page Functionality
+2026-12-18 22:01:08 [INFO ] Log - Step 8: Test Payment Page Functionality
+2026-12-18 22:01:11 [INFO ] Log - Step 8: Test Order Page Functionality
+2026-12-18 22:01:13 [INFO ] Log - Step 9: All Tests Passed!!
+2026-12-18 22:01:13 [INFO ] Log - [PASSED] verifySearchViewAndAddProductToCart
+2026-12-18 22:01:13 [INFO ] Log - Closing Chrome after entire Suite
+2026-12-18 22:01:13 [INFO ] Log - === Suite Finished: RegressionTests ===
